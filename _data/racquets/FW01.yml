@@ -6,9 +6,9 @@ first_used: ""
 
 general:
   head_size: "100 in²"
-  string_pattern: "16x19"
+  string_pattern: "16 x 19"
   unstrung_weight: "300 g"
-  stiffness: "67"
+  stiffness: "67 RA"
   beam: "23.8 mm / 26.5 mm / 22.5 mm"
   length: "68.58 cm"
 
@@ -17,7 +17,7 @@ customization:
   replacement_grip: "Yonex Excel Pro"
   overgrip: "Wilson Pro"
   dampener: "Yonex Vibration Stopper 5"
-  added_weight: "no"
+  added_weight: "No"
 
 measured_unstrung:
   weight: "299.0 g"
