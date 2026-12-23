@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 
   {% assign r = site.data.racquets[page.slug] %}
-  <title>{{ r.racket_id }}</title>
+  <title>{{ r.model | escape }}</title>
 
   <!-- Favicons -->
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
@@ -211,6 +211,10 @@
   </section>
 
   <!-- ===== Block 2: Measured Strung Specs ===== -->
+  {% assign strung_weight = r.measured_strung.weight | default: "" | strip %}
+  {% assign strung_swingweight = r.measured_strung.swingweight | default: "" | strip %}
+  {% assign strung_balance = r.measured_strung.balance | default: "" | strip %}
+  {% if strung_weight != "" or strung_swingweight != "" or strung_balance != "" %}
   <section>
     <h2 style="display: flex; align-items: center; gap: 6px;">
       Strung Specifications
@@ -226,11 +230,11 @@
       </span>
     </h2>
 
-    {% if r.measured_strung.weight != "" %}
+    {% if strung_weight != "" %}
       <div class="spec-item"><span class="label">Weight</span><span class="value">{{ r.measured_strung.weight }}</span></div>
     {% endif %}
 
-    {% if r.measured_strung.swingweight != "" %}
+    {% if strung_swingweight != "" %}
       <div class="spec-item">
         <span class="label">
           <span class="label-with-icon">Swingweight
@@ -250,10 +254,11 @@
       </div>
     {% endif %}
 
-    {% if r.measured_strung.balance != "" %}
+    {% if strung_balance != "" %}
       <div class="spec-item"><span class="label">Balance</span><span class="value">{{ r.measured_strung.balance }}</span></div>
     {% endif %}
   </section>
+  {% endif %}
 
   <!-- ===== Block 3: Customization ===== -->
   <section>
