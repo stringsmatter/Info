@@ -56,7 +56,7 @@
       font-weight: 550;
       color: rgba(0,0,0,0.56);
     }
-
+    
     .spec-card{
       padding-bottom: 12px;
     }
@@ -66,7 +66,7 @@
       font-weight: 400;
       opacity: 0.93;
     }
-
+    
     /* === Values: proportional (no monospace) + tabular numbers === */
     .value{
       font-weight: 500;
@@ -74,7 +74,7 @@
       font-variant-numeric: tabular-nums;
       letter-spacing: 0.005em;
     }
-
+    
     /* ===== Feinschliff 1: Mobile Labels etwas leichter ===== */
     @media (max-width: 600px){
       .label{ opacity: 0.85; }
@@ -94,12 +94,12 @@
         padding: 6px 8px;
         margin: 0 -8px;
       }
-
+    
       .spec-item:hover{
         background: rgba(0,0,0,0.03);
       }
     }
-
+    
     /* Hover – Dark Mode */
     @media (prefers-color-scheme: dark){
       @media (hover:hover){
@@ -377,9 +377,9 @@
 
           {% if rr.owner == my_owner and key != page.slug %}
             <div class="spec-item">
-              <span class="label">{% if first %}Racquet ID{% endif %}</span>
+              <span class="label">{% if first %}Modell{% endif %}</span>
               <span class="value">
-                <a class="value" href="{{ ('/Info/' | append: key | append: '/') | relative_url }}">{{ rr.racket_id }}</a>
+                <a class="value" href="{{ ('/Info/' | append: key | append: '/') | relative_url }}">{{ rr.model | escape }}</a>
               </span>
             </div>
             {% assign first = false %}
