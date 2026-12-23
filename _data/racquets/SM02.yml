@@ -6,9 +6,9 @@ first_used: "July 2025"
 
 general:
   head_size: "100 in²"
-  string_pattern: "16x19"
+  string_pattern: "16 x 19"
   unstrung_weight: "300 g"
-  stiffness: "68"
+  stiffness: "68 RA"
   beam: "24.5 mm / 26.5 mm / 23 mm"
   length: "68.58 cm"
 
@@ -16,8 +16,8 @@ customization:
   mains_crosses: "Luxilon Alu Power Ocean Blue 1.25"
   replacement_grip: "Yonex Excel Pro"
   overgrip: "Tourna Tac"
-  dampener: "no"
-  added_weight: "no"
+  dampener: "No"
+  added_weight: "No"
 
 measured_unstrung:
   weight: "300.9 g"
