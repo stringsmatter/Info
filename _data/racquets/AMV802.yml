@@ -8,7 +8,7 @@ general:
   head_size: "98 in²"
   string_pattern: "16x19"
   unstrung_weight: "305 g"
-  stiffness: "61"
+  stiffness: "61 RA"
   beam: "21 mm / 21 mm / 21 mm"
   length: "68.58 cm"
 
@@ -16,7 +16,7 @@ customization:
   mains_crosses: "Hyper G 1.25 / Hyper G Round 1.25"
   replacement_grip: "Wilson Leather"
   overgrip: "Wilson Pro"
-  dampener: "no"
+  dampener: "No"
   added_weight: "<1 g @12"
 
 measured_unstrung:
