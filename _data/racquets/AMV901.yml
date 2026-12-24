@@ -8,7 +8,7 @@ general:
   head_size: "98 in²"
   string_pattern: "16 x 19"
   unstrung_weight: "305 g"
-  stiffness: "62"
+  stiffness: "62 RA"
   beam: "21 mm / 21 mm / 21 mm"
   length: "68.58 cm"
 
